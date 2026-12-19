@@ -4,7 +4,7 @@
 
 Use calm editorial minimalism based on the owner-reviewed news homepage and article page. The content and images carry the hierarchy. Keep the established palette, fonts, orange logo dot, fluid public-page layout, and agreed navigation. Do not add fonts, decorative gradients, shadows, or boxed news cards. The existing lead-story image gradient is retained to make overlaid text readable.
 
-Apply this language to public pages, account/recovery/installation forms, staff screens, and the production article editor. Product contracts remain in VALUE and the stage specifications.
+Apply this language to public pages, account/recovery/installation forms, staff screens, and the production article editor. See the [product requirements](../product.md) and [stage specifications](../delivery/README.md) for product contracts.
 
 ## Shared Foundation
 

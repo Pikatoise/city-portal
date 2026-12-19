@@ -7,8 +7,8 @@
     <ProjectReference Include="../CityPortal.Identity/CityPortal.Identity.csproj" />
     <ProjectReference Include="../CityPortal.News/CityPortal.News.csproj" />
     <PackageReference Include="Npgsql.EntityFrameworkCore.PostgreSQL" Version="10.0.3" />
-    <PackageReference Include="Microsoft.EntityFrameworkCore.Design" Version="10.0.15"><PrivateAssets>all</PrivateAssets></PackageReference>
-    <PackageReference Include="Microsoft.Extensions.Diagnostics.HealthChecks.EntityFrameworkCore" Version="10.0.15" />
+    <PackageReference Include="Microsoft.EntityFrameworkCore.Design" Version="10.0.16"><PrivateAssets>all</PrivateAssets></PackageReference>
+    <PackageReference Include="Microsoft.Extensions.Diagnostics.HealthChecks.EntityFrameworkCore" Version="10.0.16" />
     <PackageReference Include="Microsoft.Extensions.AI" Version="10.11.1" />
     <PackageReference Include="Microsoft.Extensions.AI.OpenAI" Version="10.11.1" />
     <PackageReference Include="WolverineFx.EntityFrameworkCore" Version="6.64.0" />

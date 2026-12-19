@@ -7,8 +7,8 @@
     <ProjectReference Include="../CityPortal.Identity/CityPortal.Identity.csproj" />
     <ProjectReference Include="../CityPortal.News/CityPortal.News.csproj" />
     <PackageReference Include="Npgsql.EntityFrameworkCore.PostgreSQL" Version="10.0.3" />
-    <PackageReference Include="Microsoft.EntityFrameworkCore.Design" Version="10.0.15"><PrivateAssets>all</PrivateAssets></PackageReference>
-    <PackageReference Include="Microsoft.Extensions.Diagnostics.HealthChecks.EntityFrameworkCore" Version="10.0.15" />
+    <PackageReference Include="Microsoft.EntityFrameworkCore.Design" Version="10.0.16"><PrivateAssets>all</PrivateAssets></PackageReference>
+    <PackageReference Include="Microsoft.Extensions.Diagnostics.HealthChecks.EntityFrameworkCore" Version="10.0.16" />
     <PackageReference Include="Quartz" Version="4.7.3" />
   </ItemGroup>
 </Project>
