@@ -9,7 +9,7 @@ npm ci
 npm start
 ```
 
-The development server opens at `http://localhost:4200`; `/api/` requests proxy to the API at `http://localhost:5080`. The Docker Compose proxy supplies the same HTTPS origin for the frontend and API. See [local development](../docs/DEVELOPMENT.md) for the whole stack.
+The development server opens at `http://localhost:4200`; `/api/` requests proxy to the API at `http://localhost:5080`. The Docker Compose proxy supplies the same HTTPS origin for the frontend and API. See [host development](../docs/guides/verification/host-development.md) for running the frontend and API together.
 
 ```sh
 npm run build
